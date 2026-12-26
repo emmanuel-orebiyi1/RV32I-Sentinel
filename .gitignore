@@ -1,0 +1,28 @@
+# ModelSim waveform and simulation artifacts
+*.wlf
+*.wlf.*
+wlft*
+transcript
+vsim.wlf
+modelsim.ini
+
+# ModelSim generated directories
+work/
+transcript.log
+vsim_stacktrace.vstf
+
+# Quartus generated files
+db/
+incremental_db/
+output_files/
+*.qws
+
+# Compilation and temporary files
+*.bak
+*.tmp
+*.log
+# FPGA programming files
+*.sof
+*.pof
+*.jic
+*.rbf
